@@ -1,0 +1,10 @@
+{
+  "name": "PWA Meeting Reminder System",
+  "description": "Secure PWA meeting scheduler using Firestore Data Isolation and Web Push API alerting even when the browser is closed.",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
